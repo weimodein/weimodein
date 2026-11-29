@@ -1,6 +1,6 @@
  <div align="center">
 
-  <img src="./assets/profile-banner.png" alt="Jhoren Tuazon" width="100%" />
+  <img src="./assets/banner.svg" alt="Jhoren Tuazon — Full-stack web and mobile apps. Building with intention." width="100%" />
 
   <br/>
 
