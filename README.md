@@ -12,7 +12,7 @@
 
 I'm **Jhoren Tuazon**, a BSIT student from the **Philippines** who wants to understand how software works, from the interfaces people touch to the systems running behind them. I learn by building, breaking things, and figuring out why.
 
-- **Focus:** full-stack web with React, Node.js, Express and PostgreSQL
+- **Focus:** shipping full-stack apps end to end, from database schema to deployed UI, on the **PERN** stack (`PostgreSQL` · `Express` · `React` · `Node.js`) and full-stack **Next.js**
 - **Exploring:** Android development with Kotlin, and machine learning
 - **Motto:** `observe.understand.build.repeat.`
 
