@@ -13,7 +13,7 @@
 I'm **Jhoren Tuazon**, a BSIT student from the **Philippines** who wants to understand how software works, from the interfaces people touch to the systems running behind them. I learn by building, breaking things, and figuring out why.
 
 - **Focus:** shipping full-stack apps end to end, from database schema to deployed UI, on the **PERN** stack (`PostgreSQL` · `Express` · `React` · `Node.js`) and full-stack **Next.js**
-- **Exploring:** Android development with Kotlin, and machine learning
+- **Exploring:** Android development with Kotlin, React Native and machine learning
 - **Motto:** `observe.understand.build.repeat.`
 
 <div align="center">
@@ -22,7 +22,7 @@ I'm **Jhoren Tuazon**, a BSIT student from the **Philippines** who wants to unde
 
   <img src="./assets/stats.svg" alt="Language radar, top languages and GitHub activity for weimodein" width="100%" />
 
-  <sub>Redrawn daily from public repositories by a GitHub Action.</sub>
+<sub>Redrawn daily from public repositories by a GitHub Action.</sub>
 
 </div>
 
@@ -60,6 +60,7 @@ An Android application that recognizes Filipino Sign Language (FSL) gestures and
 ## Contacts
 
 <!-- TODO: replace each # (and the email address) with your real links -->
+
 <a href="#"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="#"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
