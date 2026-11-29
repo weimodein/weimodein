@@ -12,7 +12,6 @@
 
 I'm **Jhoren Tuazon**, a BSIT student from the **Philippines** who wants to understand how software works, from the interfaces people touch to the systems running behind them. I learn by building, breaking things, and figuring out why.
 
-- **Building now:** **SIGLA**, my capstone, an Android app that translates Filipino Sign Language
 - **Focus:** full-stack web with React, Node.js, Express and PostgreSQL
 - **Exploring:** Android development with Kotlin, and machine learning
 - **Motto:** `observe.understand.build.repeat.`
@@ -37,7 +36,7 @@ I'm **Jhoren Tuazon**, a BSIT student from the **Philippines** who wants to unde
 <tr>
 <td width="100%" valign="top">
 
-### SIGLA
+### SigLa
 
 **Filipino Sign Language Translation Application**
 
